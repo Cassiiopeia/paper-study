@@ -6,6 +6,8 @@
 며칠 뒤·몇 주 뒤에 다시 돌아온다. 목표는 "읽었다" 가 아니라
 **"누가 물어도 설명할 수 있다"** 이다.
 
+[웹사이트](https://cassiiopeia.github.io/paper-study/) · [규칙](CLAUDE.md) · [문서](docs/)
+
 ## 어떻게 도는가
 
 ```
