@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>paper-study: 논문을 읽고 끝내지 않기 위한 튜터</title>
+<meta name="description" content="요약을 받아 읽는 대신 답해야 다음이 열리고, 답한 것은 카드가 되어 다시 돌아오는 Claude Code 논문 튜터 저장소">
+<meta property="og:type" content="website">
+<meta property="og:title" content="paper-study: 논문을 읽고 끝내지 않기 위한 튜터">
+<meta property="og:description" content="요약을 받아 읽는 대신 답해야 다음이 열리고, 답한 것은 카드가 되어 다시 돌아오는 Claude Code 논문 튜터 저장소">
+
+<link rel="icon" href="img/mark.svg">
+<link rel="preload" as="font" type="font/woff2" href="img/manrope-latin.woff2" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="style.css">
+<style>:root{--accent:#6741d9;--accent-deep:#5130b5;--tint:#ece6ff;--ring:#ddd2fc}</style>
+</head>
+<body id="top">
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="wrap">
+  <a class="brand" href="#top"><img width="40" height="40" src="img/mark.svg" alt="">paper-study</a>
+  <nav aria-label="페이지 안 이동"><a href="#features">규칙</a><a href="#start">시작하기</a><a href="#stages">읽는 차수</a><a href="#faq">질문</a><a href="https://github.com/Cassiiopeia/paper-study/tree/main/docs">문서 <span aria-hidden="true">↗</span></a></nav>
+  <nav aria-label="다른 페이지"><a class="pill" href="https://github.com/Cassiiopeia/paper-study">GitHub <span aria-hidden="true">↗</span></a></nav>
+</header>
+<main id="main">
+  <section class="hero wrap">
+    <div class="pitch">
+      <p class="tag">논문 같이 읽기 Claude Code 튜터</p>
+      <h1>읽었다 말고,<br><em>설명할 수<svg viewBox="0 0 253 24" preserveAspectRatio="none" aria-hidden="true"><path d="M4 17Q128 -3 248 10Q173 9 123 20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="7"/></svg></em> 있게</h1>
+      <p class="lead">요약을 받아 읽는 것이 아니라 <b>답을 해야 다음이 열리고</b>, 답한 것은 카드가 되어 며칠 뒤, 몇 주 뒤에 다시 돌아옵니다. 목표는 누가 물어도 설명할 수 있는 것입니다.</p>
+      <div class="actions"><a class="pill" href="#start">시작하기 <span aria-hidden="true">↓</span></a><a href="https://github.com/Cassiiopeia/paper-study/blob/main/CLAUDE.md">전체 규칙 읽기 <span aria-hidden="true">↗</span></a></div>
+    </div>
+    <div class="stage"><div class="tape"></div><figure class="win paper"><figcaption><i></i><i></i><i></i><span>Claude Code</span></figcaption><pre><code><span class="mu"># PDF를 papers/에 넣고</span>
+<span class="ac">/tutor</span>
+<span class="mu"># 복습 카드부터, 이어서 새 구간</span>
+<span class="mu"># 조수는 "몇 쪽 어느 문단"까지만 말한다</span></code></pre></figure><figure class="win ink"><figcaption><i></i><i></i><i></i><span>복습 일정</span></figcaption><pre><code>매 구간마다 카드 <span class="ac">2~4장</span>
+1일 → 3일 → 7일 → 21일 → 60일
+<span class="bad">틀리면 처음으로</span>
+<span class="ok">복습을 마쳐야 새 구간이 열린다</span></code></pre></figure><svg class="sparks" aria-hidden="true" viewBox="0 0 88 96"><path fill="#ffca32" stroke="#171722" stroke-width="3" d="M38 5Q41 39 71 44Q39 49 35 83Q31 49 4 44Q34 39 38 5Z"/><path fill="var(--accent)" d="M71 60Q73 75 88 77Q74 80 71 95Q68 80 54 77Q69 74 71 60Z"/></svg><svg class="rays" aria-hidden="true" viewBox="0 0 82 68"><path d="m10 38 4-31m12 34L51 9M40 54l35-8" fill="none" stroke="var(--accent)" stroke-width="7" stroke-linecap="round"/></svg></div>
+  </section>
+  <section class="say"><div class="wrap quote"><span class="badge" aria-hidden="true">P</span><blockquote>기록만 쌓이고 기억은 안 남는 흔한 실패를 막습니다. 세션을 열면 복습 카드부터 나옵니다.</blockquote></div></section>
+  <section id="features" class="wrap">
+    <div class="intro"><h2>규칙 넷, 사용자 부담은 0</h2><p class="lead">채팅에서 답만 하면 됩니다. 기록, 카드, 복습 일정, 커밋은 전부 조수가 합니다.</p></div>
+    <div class="cards"><article class="card"><b aria-hidden="true">01</b><h3>요약 금지</h3><p>조수는 내용을 먼저 말하지 않습니다. "몇 쪽 어느 문단"까지만 알려 줍니다.</p></article><article class="card"><b aria-hidden="true">02</b><h3>통행세</h3><p>직전 구간에 답해야 다음이 열립니다. 틀린 답은 통과하고, <b>빈 답만</b> 되돌립니다.</p></article><article class="card"><b aria-hidden="true">03</b><h3>15~20분치씩</h3><p>한 세션에 한 장(章) 이하만 읽습니다. 여러 쪽과 여러 질문을 한 번에 주지 않습니다.</p></article><article class="card"><b aria-hidden="true">04</b><h3>본인 말로 3문장</h3><p>용어 없이 설명하지 못하면 그 구간은 안 읽힌 것으로 봅니다.</p></article><article class="card"><b aria-hidden="true">05</b><h3>쌓일수록 값어치가 커지는 기록</h3><p><code>knowledge/</code>에 인출 카드와 복습 일정, 쟁점 지도, 용어 사전이 쌓이고 논문마다 <code>notes/</code>에 세션 로그와 5분 설명 대본이 남습니다.</p></article><article class="card"><b aria-hidden="true">06</b><h3>원문은 봉해서</h3><p>저장소가 공개라 원문 PDF를 평문으로 두지 않습니다. <code>papers/*.pdf</code>는 gitignore 되고, AES-256-GCM으로 봉한 <code>.enc</code>만 올라갑니다.</p></article></div>
+  </section>
+  <section id="start">
+    <div class="wrap chapter">
+      <div><h2>시작하기</h2><p class="lead">전체 규칙은 <a href="https://github.com/Cassiiopeia/paper-study/blob/main/CLAUDE.md">CLAUDE.md</a>에 있고, 조수가 세션마다 읽습니다.</p></div>
+      <ol><li><h3>PDF를 papers/에 넣습니다</h3><p>원문을 봉하려면 키가 필요합니다. 처음 한 번 <code>keygen</code>으로 만들고, 키는 환경변수 <code>PAPER_STUDY_KEY</code>나 <code>.key</code> 파일에서 읽습니다. 둘 다 gitignore 대상입니다.</p><div class="command"><code data-tab="0">python scripts/vault.py keygen</code><button type="button" hidden>복사</button></div><small role="status"></small></li><li><h3>Claude Code에서 세션을 엽니다</h3><p>인자로 논문 이름이나 슬러그를 주면 그 논문으로 엽니다.</p><div class="command"><code data-tab="0">/tutor</code><button type="button" hidden>복사</button></div><small role="status"></small></li><li><h3>도구는 조수가 쓰지만, 직접도 됩니다</h3><div class="switch" role="group" aria-label="도구 고르기"><label><input type="radio" name="tab2" value="0" checked><span>복습</span></label><label><input type="radio" name="tab2" value="1"><span>원문</span></label></div><div class="command"><code data-tab="0">python scripts/review.py due
+python scripts/review.py grade &lt;id&gt; o|t|x
+python scripts/review.py stats</code><code data-tab="1">python scripts/vault.py unseal
+python scripts/vault.py seal</code><button type="button" hidden>복사</button></div><small role="status"></small></li></ol>
+    </div>
+  </section>
+  <section id="stages" class="wrap chapter"><div><h2>한 논문을 네 번 읽는다</h2><p class="lead">차수마다 구간을 나누고, 매 구간마다 카드 2~4장을 만듭니다.</p></div><div><table><thead><tr><th scope="col">차수</th><th scope="col">무엇을</th></tr></thead><tbody><tr><th scope="row">1차 뼈대</th><td><span class="ac">초록과 결론</span></td></tr><tr><th scope="row">2차 논증</th><td><span class="ac">장마다 한 세션</span></td></tr><tr><th scope="row">3차 비판</th><td><span class="ac">한계, 내 프로젝트에 걸리는 곳</span></td></tr><tr><th scope="row">설명 시험</th><td><span class="ok">5분 발표 + 꼬리질문</span></td></tr></tbody></table><p class="reads">예상 질문은 <code>02-defense.md</code>에 ○/✗로 남고, 발표 전날 ✗만 봅니다. 최종 관문은 <code>04-explain.md</code>의 5분 설명 대본입니다.</p></div></section>
+  <section class="wrap chapter" id="faq">
+    <h2>자주 묻는 질문</h2>
+    <div><details><summary>틀리게 답하면 다음으로 못 가나요?</summary><p>틀린 답은 통과합니다. 빈 답만 되돌리고, 그때는 힌트 사다리를 한 단계 올립니다.</p></details><details><summary>원문 PDF가 공개되지 않나요?</summary><p><code>papers/*.pdf</code>는 gitignore 되고 AES-256-GCM으로 봉한 <code>.enc</code>만 커밋됩니다. nonce를 원문에서 결정론적으로 뽑아서 같은 PDF는 다시 봉해도 암호문이 같고, 불필요한 diff가 없습니다.</p></details><details><summary>base64로 올리면 안 되나요?</summary><p>base64는 암호화가 아닙니다. 키 없이 되돌아가므로 원문을 그냥 올린 것과 같습니다. 원문 저작권이 걱정되면 <code>papers/</code>를 통째로 gitignore 하는 편이 깨끗합니다.</p></details><details><summary>키는 어디에 적어 두나요?</summary><p>키 값은 어디에도 적지 않습니다. <code>keygen</code>은 키를 화면에 찍지 않고, <code>PAPER_STUDY_KEY</code>와 <code>.key</code>는 gitignore 대상입니다.</p></details><details><summary>설계 배경은 어디에 있나요?</summary><p><a href="https://github.com/Cassiiopeia/paper-study/tree/main/docs/superpowers">docs/superpowers</a>에 설계 스펙과 구현 계획이 있습니다.</p></details></div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#top"><img width="40" height="40" src="img/mark.svg" alt="">paper-study</a>
+    <a href="https://github.com/Cassiiopeia/paper-study">소스</a><a href="https://github.com/Cassiiopeia/paper-study/tree/main/docs">문서</a><a href="https://github.com/Cassiiopeia/paper-study/releases">릴리스</a><a href="https://github.com/Cassiiopeia/paper-study/issues">이슈</a>
+    <a href="#top">맨 위로 ↑</a>
+    <small>만든 사람 @Cassiiopeia.</small>
+  </div>
+</footer>
+<script>
+  // 고른 탭의 명령만 보이고, 복사도 보이는 그 명령만 한다.
+  for (const step of document.querySelectorAll('#start li')) {
+    const button = step.querySelector('.command button');
+    if (!button) continue;
+    const status = step.querySelector('[role=status]');
+    const visible = () => {
+      const picked = step.querySelector('input:checked');
+      return step.querySelector(`code[data-tab="${picked ? picked.value : 0}"]`);
+    };
+    const show = () => step.querySelectorAll('.command code').forEach(code => code.hidden = code !== visible());
+    show();
+    step.addEventListener('change', () => { show(); status.textContent = ''; });
+    button.hidden = false;
+    button.addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText(visible().innerText); status.textContent = "복사했어요."; }
+      catch { status.textContent = "복사하지 못했어요. 직접 선택해 주세요."; }
+    });
+  }
+  // 글은 숨기지 않고, 카드가 처음 보일 때만 살짝 내려앉는다.
+  if ('IntersectionObserver' in window) {
+    const land = new IntersectionObserver(entries => {
+      for (const entry of entries) if (entry.isIntersecting) { entry.target.classList.add('land'); land.unobserve(entry.target); }
+    }, {threshold: 0.25});
+    document.querySelectorAll('.quote, .card').forEach(item => land.observe(item));
+  }
+</script>
+</body>
+</html>
