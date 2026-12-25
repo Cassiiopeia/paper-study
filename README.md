@@ -93,6 +93,6 @@ nonce 를 원문에서 결정론적으로 뽑으므로 같은 PDF 는 다시 봉
 ---
 
 <!-- AUTO-VERSION-SECTION: DO NOT EDIT MANUALLY -->
-## 최신 버전 : v0.0.1
+## 최신 버전 : v0.1.0 (2026-12-25)
 
 [전체 버전 기록 보기](CHANGELOG.md)
