@@ -198,9 +198,11 @@ jobs:
 
       - name: Summary
         if: always()
+        env:
+          BRANCH_REF: ${{ github.ref_name }}
         run: |
           echo "version-control workflow finished"
           echo "  skipped (release merge / trunk-based): ${{ steps.release_guard.outputs.skip }}"
           echo "  previous version: ${{ steps.current_version.outputs.current_version }}"
           echo "  new version: ${{ steps.version.outputs.new_version }}"
-          echo "  branch: ${{ github.ref_name }}"
+          echo "  branch: ${BRANCH_REF}"
