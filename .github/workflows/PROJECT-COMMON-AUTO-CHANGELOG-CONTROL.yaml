@@ -235,8 +235,10 @@ jobs:
           python3 .github/scripts/changelog_manager.py generate-md
 
       - name: Commit release docs to the PR head branch
+        env:
+          PR_HEAD_REF: ${{ github.event.pull_request.head.ref }}
         run: |
-          HEAD_BRANCH="${{ github.event.pull_request.head.ref }}"
+          HEAD_BRANCH="${PR_HEAD_REF}"
           VERSION="${{ steps.bump.outputs.new_version }}"
 
           # Working files must not land in the repo
